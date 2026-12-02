@@ -1,0 +1,73 @@
+# SliceBridge 3D Tools — Free AI 3D `.GLB → .STL` & Multi-Color `.3MF` Utilities
+
+Free browser utilities, 1-click Userscript, Browser Bookmarklet, and standalone Python CLI for 3D printing makers (available natively in **15 languages** at **[slicebridge.com](https://slicebridge.com)**).
+
+- **SliceScan ([slicebridge.com/scan](https://slicebridge.com/scan)):** No Pro plan needed — inspect public 3D models from **Meshy, Tripo3D, Hunyuan3D, Hi3D/Hitem3D & Hyper3D Rodin** right in your browser (with Draco & Meshopt decoding), download raw `.GLB` free forever, extract embedded 4K PBR textures, and export **100/150/200 mm Z-up print-ready `.STL` / `.OBJ`** in 1 click without opening Blender.
+- **SliceBridge AI Studio ([slicebridge.com/studio](https://slicebridge.com/studio)):** Free single-file multi-color `.3MF` converter for **Flashforge** (`Creator 5 Pro`, `Creator 5`, `AD5X`, `AD5M`) and **Snapmaker** (`U1`, `J1s`, `Artisan`, `A350`) — keeps **editable `.3MF` text truly editable** instead of baking text into static mesh, preserves native slicer settings (`Keep Your Settings`), and fixes `"Invalid values found in the 3MF"` errors.
+
+---
+
+## 1. 1-Click Browser Userscript (Tampermonkey / Violentmonkey)
+
+Adds a lightweight floating **`⚡ Open in SliceScan (.GLB → .STL)`** button on public Meshy, Tripo3D, Hunyuan3D, Hi3D/Hitem3D, and Hyper3D Rodin showcase pages.
+
+👉 **[Click here to install `slicescan-quick-open.user.js` (1-Click Raw Install)](https://raw.githubusercontent.com/hainamchung/slicebridge-3d-tools/main/userscripts/slicescan-quick-open.user.js)**
+
+*(Requires [Tampermonkey](https://www.tampermonkey.net/) or [Violentmonkey](https://violentmonkey.github.io/). Zero tracking, MIT licensed, opens `https://slicebridge.com/scan?url=...` in a new tab.)*
+
+---
+
+## 2. Zero-Install Browser Bookmarklet
+
+Create a new bookmark in Chrome, Firefox, Edge, Safari, or Brave and paste this as the URL — then click it on any public AI 3D model page:
+
+```javascript
+javascript:void(window.open('https://slicebridge.com/scan?src=bookmarklet&url='+encodeURIComponent(location.href),'_blank'))
+```
+
+---
+
+## 3. Standalone Python CLI: `.GLB → 150mm Z-Up Binary .STL`
+
+Pure Python 3 standard library (zero `pip` packages needed) for uncompressed `.glb` files:
+
+```bash
+python3 tools/glb_to_stl_mm.py my_model.glb --height-mm 150 -o my_model_150mm.stl
+```
+
+What it does automatically:
+1. Rotates glTF **Y-up** coordinates to 3D-printer **Z-up** (no more sideways figurines in your slicer).
+2. Uniformly scales to your target millimeter print height (`100mm`, `150mm`, `200mm`, etc.).
+3. Centers X/Y at `0, 0` and seats the bottom cleanly on `Z = 0`.
+
+> **Tip:** If your `.glb` uses **Draco** or **Meshopt** compression (common on Tripo3D, Rodin & Hunyuan3D), drop it directly into **[slicebridge.com/scan](https://slicebridge.com/scan)** for instant in-browser WebGL decoding, 4K PBR texture extraction, and 1-click `.STL` / `.OBJ` export.
+
+---
+
+## 4. Localized Web Tools & Guides (11 Markets)
+
+| Language | SliceScan (AI 3D `.GLB → .STL`) | `.3MF` Converter Studio | Local Guide |
+|---|---|---|---|
+| 🇺🇸 English | [slicebridge.com/scan](https://slicebridge.com/scan) | [slicebridge.com/studio](https://slicebridge.com/studio) | This README |
+| 🇧🇷 Português (BR) | [slicebridge.com/pt/scan](https://slicebridge.com/pt/scan) | [slicebridge.com/pt/studio](https://slicebridge.com/pt/studio) | [Guia PT-BR](guides/pt-br-baixar-meshy-tripo-stl-gratis.md) |
+| 🇪🇸 Español | [slicebridge.com/es/scan](https://slicebridge.com/es/scan) | [slicebridge.com/es/studio](https://slicebridge.com/es/studio) | [Guía ES](guides/es-descargar-meshy-tripo-stl-gratis.md) |
+| 🇩🇪 Deutsch | [slicebridge.com/de/scan](https://slicebridge.com/de/scan) | [slicebridge.com/de/studio](https://slicebridge.com/de/studio) | [Anleitung DE](guides/de-meshy-tripo-3d-modelle-stl-kostenlos.md) |
+| 🇫🇷 Français | [slicebridge.com/fr/scan](https://slicebridge.com/fr/scan) | [slicebridge.com/fr/studio](https://slicebridge.com/fr/studio) | [Guide FR](guides/fr-telecharger-meshy-tripo-stl-gratuit.md) |
+| 🇮🇹 Italiano | [slicebridge.com/it/scan](https://slicebridge.com/it/scan) | [slicebridge.com/it/studio](https://slicebridge.com/it/studio) | Auto-localized UI |
+| 🇵🇱 Polski | [slicebridge.com/pl/scan](https://slicebridge.com/pl/scan) | [slicebridge.com/pl/studio](https://slicebridge.com/pl/studio) | Auto-localized UI |
+| 🇯🇵 日本語 | [slicebridge.com/ja/scan](https://slicebridge.com/ja/scan) | [slicebridge.com/ja/studio](https://slicebridge.com/ja/studio) | [日本語ガイド](guides/ja-meshy-tripo-glb-stl-free.md) |
+| 🇰🇷 한국어 | [slicebridge.com/ko/scan](https://slicebridge.com/ko/scan) | [slicebridge.com/ko/studio](https://slicebridge.com/ko/studio) | Auto-localized UI |
+| 🇳🇱 Nederlands | [slicebridge.com/nl/scan](https://slicebridge.com/nl/scan) | [slicebridge.com/nl/studio](https://slicebridge.com/nl/studio) | Auto-localized UI |
+| 🇹🇷 Türkçe | [slicebridge.com/tr/scan](https://slicebridge.com/tr/scan) | [slicebridge.com/tr/studio](https://slicebridge.com/tr/studio) | Auto-localized UI |
+
+---
+
+## 5. Free Maker Tools on SliceBridge
+- **3MF Multi-Color Converter (Flashforge / Snapmaker):** https://slicebridge.com/studio
+- **SliceScan AI 3D Inspector & `.GLB → .STL`:** https://slicebridge.com/scan
+- **AMS vs 4-Head Purge Waste Calculator:** https://slicebridge.com/tools/purge-waste-calculator
+- **3D Print & Etsy Profit Calculator:** https://slicebridge.com/tools/print-cost-calculator
+- **3MF Error Fixer:** https://slicebridge.com/tools/3mf-error-fixer
+
+## License
+MIT — free to fork, star, and share. Always respect original model creator licenses when downloading public AI 3D assets.
