@@ -3,6 +3,7 @@
 Free browser utilities, 1-click Userscript, Browser Bookmarklet, and standalone Python CLI for 3D printing makers (available natively in **15 languages** at **[slicebridge.com](https://slicebridge.com)**).
 
 - **SliceScan ([slicebridge.com/scan](https://slicebridge.com/scan)):** No Pro plan needed — inspect public 3D models from **Meshy, Tripo3D, Hunyuan3D, Hi3D/Hitem3D & Hyper3D Rodin** right in your browser (with Draco & Meshopt decoding), download raw `.GLB` free forever, extract embedded 4K PBR textures, and export **100/150/200 mm Z-up print-ready `.STL` / `.OBJ`** in 1 click without opening Blender.
+- **⚡ 1-Second URL-Prefix Trick:** Prepend `slicebridge.com/` directly in front of any public Meshy or Tripo3D URL in your browser bar (e.g. `https://slicebridge.com/https://www.meshy.ai/s/FUthFr`) to jump straight into live 3D inspection & `.STL` export!
 - **SliceBridge AI Studio ([slicebridge.com/studio](https://slicebridge.com/studio)):** Free single-file multi-color `.3MF` converter for **Flashforge** (`Creator 5 Pro`, `Creator 5`, `AD5X`, `AD5M`) and **Snapmaker** (`U1`, `J1s`, `Artisan`, `A350`) — keeps **editable `.3MF` text truly editable** instead of baking text into static mesh, preserves native slicer settings (`Keep Your Settings`), and fixes `"Invalid values found in the 3MF"` errors.
 
 ---
