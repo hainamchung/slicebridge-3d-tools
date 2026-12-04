@@ -53,10 +53,10 @@ What it does automatically:
 | 🇪🇸 Español | [slicebridge.com/es/scan](https://slicebridge.com/es/scan) | [slicebridge.com/es/studio](https://slicebridge.com/es/studio) | [Guía ES](guides/es-descargar-meshy-tripo-stl-gratis.md) |
 | 🇩🇪 Deutsch | [slicebridge.com/de/scan](https://slicebridge.com/de/scan) | [slicebridge.com/de/studio](https://slicebridge.com/de/studio) | [Anleitung DE](guides/de-meshy-tripo-3d-modelle-stl-kostenlos.md) |
 | 🇫🇷 Français | [slicebridge.com/fr/scan](https://slicebridge.com/fr/scan) | [slicebridge.com/fr/studio](https://slicebridge.com/fr/studio) | [Guide FR](guides/fr-telecharger-meshy-tripo-stl-gratuit.md) |
-| 🇮🇹 Italiano | [slicebridge.com/it/scan](https://slicebridge.com/it/scan) | [slicebridge.com/it/studio](https://slicebridge.com/it/studio) | Auto-localized UI |
-| 🇵🇱 Polski | [slicebridge.com/pl/scan](https://slicebridge.com/pl/scan) | [slicebridge.com/pl/studio](https://slicebridge.com/pl/studio) | Auto-localized UI |
+| 🇮🇹 Italiano | [slicebridge.com/it/scan](https://slicebridge.com/it/scan) | [slicebridge.com/it/studio](https://slicebridge.com/it/studio) | [Guida IT](guides/it-scaricare-meshy-tripo-stl-gratis.md) |
+| 🇵🇱 Polski | [slicebridge.com/pl/scan](https://slicebridge.com/pl/scan) | [slicebridge.com/pl/studio](https://slicebridge.com/pl/studio) | [Poradnik PL](guides/pl-pobierz-meshy-tripo-stl-za-darmo.md) |
 | 🇯🇵 日本語 | [slicebridge.com/ja/scan](https://slicebridge.com/ja/scan) | [slicebridge.com/ja/studio](https://slicebridge.com/ja/studio) | [日本語ガイド](guides/ja-meshy-tripo-glb-stl-free.md) |
-| 🇰🇷 한국어 | [slicebridge.com/ko/scan](https://slicebridge.com/ko/scan) | [slicebridge.com/ko/studio](https://slicebridge.com/ko/studio) | Auto-localized UI |
+| 🇰🇷 한국어 | [slicebridge.com/ko/scan](https://slicebridge.com/ko/scan) | [slicebridge.com/ko/studio](https://slicebridge.com/ko/studio) | [한국어 가이드](guides/ko-meshy-tripo-glb-stl-free.md) |
 | 🇳🇱 Nederlands | [slicebridge.com/nl/scan](https://slicebridge.com/nl/scan) | [slicebridge.com/nl/studio](https://slicebridge.com/nl/studio) | Auto-localized UI |
 | 🇹🇷 Türkçe | [slicebridge.com/tr/scan](https://slicebridge.com/tr/scan) | [slicebridge.com/tr/studio](https://slicebridge.com/tr/studio) | Auto-localized UI |
 
