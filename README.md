@@ -63,9 +63,14 @@ What it does automatically:
 
 ---
 
-## 5. Free Maker Tools on SliceBridge
+## 5. Free Maker Tools & Troubleshooting Guides on SliceBridge
+- **⚡ 1-Second URL-Prefix Trick:** Prepend `slicebridge.com/` before any public Meshy/Tripo/Hunyuan/Rodin link — e.g. `https://slicebridge.com/https://www.meshy.ai/s/6LXGR3`
+- **Fix Anycubic Kobra 3/S1 `"Invalid values found in the 3MF"` & Snapmaker U1 Guide:** [guides/anycubic-kobra-3-snapmaker-u1-invalid-3mf-fix.md](guides/anycubic-kobra-3-snapmaker-u1-invalid-3mf-fix.md)
+- **Convert Rodin / Hunyuan3D / Tripo3D Chibi Anime Figures (`.GLB → 150mm .STL`):** [guides/rodin-hunyuan-chibi-anime-glb-to-resin-stl.md](guides/rodin-hunyuan-chibi-anime-glb-to-resin-stl.md)
 - **3MF Multi-Color Converter (Flashforge / Snapmaker):** https://slicebridge.com/studio
+- **Universal `.3MF → .STL` & Split-Color `.STL` Extractor:** https://slicebridge.com/convert/3mf-to-stl
 - **SliceScan AI 3D Inspector & `.GLB → .STL`:** https://slicebridge.com/scan
+- **Creality Space Pi vs SUNLU S2 vs S4 Dryer Lab Comparison:** https://slicebridge.com/compare/creality-space-pi-vs-sunlu-s2-vs-s4
 - **AMS vs 4-Head Purge Waste Calculator:** https://slicebridge.com/tools/purge-waste-calculator
 - **3D Print & Etsy Profit Calculator:** https://slicebridge.com/tools/print-cost-calculator
 - **3MF Error Fixer:** https://slicebridge.com/tools/3mf-error-fixer
