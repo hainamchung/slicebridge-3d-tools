@@ -3,7 +3,7 @@
 Free browser utilities, 1-click Userscript, Browser Bookmarklet, and standalone Python CLI for 3D printing makers (available natively in **15 languages** at **[slicebridge.com](https://slicebridge.com)**).
 
 - **SliceScan ([slicebridge.com/scan](https://slicebridge.com/scan)):** No Pro plan needed — inspect public 3D models from **Meshy, Tripo3D, Hunyuan3D, Hi3D/Hitem3D & Hyper3D Rodin** right in your browser (with Draco & Meshopt decoding), download raw `.GLB` free forever, extract embedded 4K PBR textures, and export **100/150/200 mm Z-up print-ready `.STL` / `.OBJ`** in 1 click without opening Blender.
-- **⚡ 1-Second URL-Prefix Trick:** Prepend `slicebridge.com/` directly in front of any public Meshy or Tripo3D URL in your browser bar (e.g. `https://slicebridge.com/https://www.meshy.ai/s/FUthFr`) to jump straight into live 3D inspection & `.STL` export!
+- **⚡ 1-Second URL-Prefix Trick:** Prepend `slicebridge.com/` directly in front of any public Meshy or Tripo3D URL in your browser bar (e.g. `https://slicebridge.com/https://www.meshy.ai/s/6LXGR3`) to jump straight into live 3D inspection & `.STL` export!
 - **SliceBridge AI Studio ([slicebridge.com/studio](https://slicebridge.com/studio)):** Free single-file multi-color `.3MF` converter for **Flashforge** (`Creator 5 Pro`, `Creator 5`, `AD5X`, `AD5M`) and **Snapmaker** (`U1`, `J1s`, `Artisan`, `A350`) — keeps **editable `.3MF` text truly editable** instead of baking text into static mesh, preserves native slicer settings (`Keep Your Settings`), and fixes `"Invalid values found in the 3MF"` errors.
 
 ---
@@ -43,13 +43,27 @@ What it does automatically:
 
 > **Tip:** If your `.glb` uses **Draco** or **Meshopt** compression (common on Tripo3D, Rodin & Hunyuan3D), drop it directly into **[slicebridge.com/scan](https://slicebridge.com/scan)** for instant in-browser WebGL decoding, 4K PBR texture extraction, and 1-click `.STL` / `.OBJ` export.
 
+### 3b. Standalone Python CLI: Bambu / MakerWorld `.3MF → Binary .STL` (Merged or `--split`)
+
+Extract clean binary `.STL` geometry from Bambu Studio, MakerWorld, PrusaSlicer, or OrcaSlicer `.3MF` project files (including `3D/Objects/*.model` sub-assemblies and 4×3 affine transforms) using only Python 3 stdlib:
+
+```bash
+# Single merged .STL seated on Z=0 for Cura, Chitubox, Lychee, or PrusaSlicer
+python3 tools/extract_3mf_to_stl.py makerworld_model.3mf --seat-z0 -o makerworld_model.stl
+
+# Split every build-plate object into individual .STL files
+python3 tools/extract_3mf_to_stl.py makerworld_model.3mf --split --seat-z0 -o ./stl_parts
+```
+
+*(Prefer zero-install browser conversion or color-based split `.STL`s? Use **[slicebridge.com/convert/3mf-to-stl](https://slicebridge.com/convert/3mf-to-stl)** — single files are 100% free forever.)*
+
 ---
 
-## 4. Localized Web Tools & Guides (11 Markets)
+## 4. Localized Web Tools & Guides (12 Markets)
 
 | Language | SliceScan (AI 3D `.GLB → .STL`) | `.3MF` Converter Studio | Local Guide |
 |---|---|---|---|
-| 🇺🇸 English | [slicebridge.com/scan](https://slicebridge.com/scan) | [slicebridge.com/studio](https://slicebridge.com/studio) | This README |
+| 🇺🇸 English | [slicebridge.com/scan](https://slicebridge.com/scan) | [slicebridge.com/studio](https://slicebridge.com/studio) | [Cura / Chitubox / Lychee `.3MF → .STL`](guides/open-makerworld-3mf-in-cura-chitubox-lychee.md) |
 | 🇧🇷 Português (BR) | [slicebridge.com/pt/scan](https://slicebridge.com/pt/scan) | [slicebridge.com/pt/studio](https://slicebridge.com/pt/studio) | [Guia PT-BR](guides/pt-br-baixar-meshy-tripo-stl-gratis.md) |
 | 🇪🇸 Español | [slicebridge.com/es/scan](https://slicebridge.com/es/scan) | [slicebridge.com/es/studio](https://slicebridge.com/es/studio) | [Guía ES](guides/es-descargar-meshy-tripo-stl-gratis.md) |
 | 🇩🇪 Deutsch | [slicebridge.com/de/scan](https://slicebridge.com/de/scan) | [slicebridge.com/de/studio](https://slicebridge.com/de/studio) | [Anleitung DE](guides/de-meshy-tripo-3d-modelle-stl-kostenlos.md) |
@@ -58,13 +72,15 @@ What it does automatically:
 | 🇵🇱 Polski | [slicebridge.com/pl/scan](https://slicebridge.com/pl/scan) | [slicebridge.com/pl/studio](https://slicebridge.com/pl/studio) | [Poradnik PL](guides/pl-pobierz-meshy-tripo-stl-za-darmo.md) |
 | 🇯🇵 日本語 | [slicebridge.com/ja/scan](https://slicebridge.com/ja/scan) | [slicebridge.com/ja/studio](https://slicebridge.com/ja/studio) | [日本語ガイド](guides/ja-meshy-tripo-glb-stl-free.md) |
 | 🇰🇷 한국어 | [slicebridge.com/ko/scan](https://slicebridge.com/ko/scan) | [slicebridge.com/ko/studio](https://slicebridge.com/ko/studio) | [한국어 가이드](guides/ko-meshy-tripo-glb-stl-free.md) |
-| 🇳🇱 Nederlands | [slicebridge.com/nl/scan](https://slicebridge.com/nl/scan) | [slicebridge.com/nl/studio](https://slicebridge.com/nl/studio) | Auto-localized UI |
-| 🇹🇷 Türkçe | [slicebridge.com/tr/scan](https://slicebridge.com/tr/scan) | [slicebridge.com/tr/studio](https://slicebridge.com/tr/studio) | Auto-localized UI |
+| 🇮🇩 Bahasa Indonesia | [slicebridge.com/id/scan](https://slicebridge.com/id/scan) | [slicebridge.com/id/studio](https://slicebridge.com/id/studio) | [Panduan ID](guides/id-unduh-model-3d-meshy-tripo-stl-gratis.md) |
+| 🇳🇱 Nederlands | [slicebridge.com/nl/scan](https://slicebridge.com/nl/scan) | [slicebridge.com/nl/studio](https://slicebridge.com/nl/studio) | [Handleiding NL](guides/nl-meshy-tripo-3d-modellen-stl-gratis.md) |
+| 🇹🇷 Türkçe | [slicebridge.com/tr/scan](https://slicebridge.com/tr/scan) | [slicebridge.com/tr/studio](https://slicebridge.com/tr/studio) | [Kılavuz TR](guides/tr-meshy-tripo-ucretsiz-stl-indirme.md) |
 
 ---
 
 ## 5. Free Maker Tools & Troubleshooting Guides on SliceBridge
 - **⚡ 1-Second URL-Prefix Trick:** Prepend `slicebridge.com/` before any public Meshy/Tripo/Hunyuan/Rodin link — e.g. `https://slicebridge.com/https://www.meshy.ai/s/6LXGR3`
+- **Open MakerWorld / Bambu `.3MF` in Cura, Chitubox, Lychee & PrusaSlicer:** [guides/open-makerworld-3mf-in-cura-chitubox-lychee.md](guides/open-makerworld-3mf-in-cura-chitubox-lychee.md)
 - **Fix Anycubic Kobra 3/S1 `"Invalid values found in the 3MF"` & Snapmaker U1 Guide:** [guides/anycubic-kobra-3-snapmaker-u1-invalid-3mf-fix.md](guides/anycubic-kobra-3-snapmaker-u1-invalid-3mf-fix.md)
 - **Convert Rodin / Hunyuan3D / Tripo3D Chibi Anime Figures (`.GLB → 150mm .STL`):** [guides/rodin-hunyuan-chibi-anime-glb-to-resin-stl.md](guides/rodin-hunyuan-chibi-anime-glb-to-resin-stl.md)
 - **3MF Multi-Color Converter (Flashforge / Snapmaker):** https://slicebridge.com/studio
