@@ -80,12 +80,16 @@ python3 tools/extract_3mf_to_stl.py makerworld_model.3mf --split --seat-z0 -o ./
 
 ## 5. Free Maker Tools & Troubleshooting Guides on SliceBridge
 - **⚡ 1-Second URL-Prefix Trick:** Prepend `slicebridge.com/` before any public Meshy/Tripo/Hunyuan/Rodin link — e.g. `https://slicebridge.com/https://www.meshy.ai/s/6LXGR3`
+- **Tripo3D vs Meshy vs Hunyuan3D Free `.GLB → 150mm .STL` Comparison:** [guides/tripo3d-vs-meshy-vs-hunyuan3d-free-stl-export.md](guides/tripo3d-vs-meshy-vs-hunyuan3d-free-stl-export.md) | [Full Web Benchmark](https://slicebridge.com/scan/tripo3d-vs-meshy-vs-hunyuan3d-3d-printing)
+- **Convert Bambu / MakerWorld `.3MF` for Cura, Chitubox, Lychee & Elegoo:** [guides/bambu-3mf-to-cura-chitubox-lychee-workflow.md](guides/bambu-3mf-to-cura-chitubox-lychee-workflow.md) | [Web Extractor](https://slicebridge.com/convert/bambu-3mf-to-cura-chitubox-lychee-stl)
+- **Free `.GLB → .STL` Converter Without Blender:** https://slicebridge.com/scan/free-glb-to-stl-converter-without-blender
 - **Open MakerWorld / Bambu `.3MF` in Cura, Chitubox, Lychee & PrusaSlicer:** [guides/open-makerworld-3mf-in-cura-chitubox-lychee.md](guides/open-makerworld-3mf-in-cura-chitubox-lychee.md)
 - **Fix Anycubic Kobra 3/S1 `"Invalid values found in the 3MF"` & Snapmaker U1 Guide:** [guides/anycubic-kobra-3-snapmaker-u1-invalid-3mf-fix.md](guides/anycubic-kobra-3-snapmaker-u1-invalid-3mf-fix.md)
 - **Convert Rodin / Hunyuan3D / Tripo3D Chibi Anime Figures (`.GLB → 150mm .STL`):** [guides/rodin-hunyuan-chibi-anime-glb-to-resin-stl.md](guides/rodin-hunyuan-chibi-anime-glb-to-resin-stl.md)
 - **3MF Multi-Color Converter (Flashforge / Snapmaker):** https://slicebridge.com/studio
 - **Universal `.3MF → .STL` & Split-Color `.STL` Extractor:** https://slicebridge.com/convert/3mf-to-stl
 - **SliceScan AI 3D Inspector & `.GLB → .STL`:** https://slicebridge.com/scan
+- **Filament Dryers Compared (Polymaker PolyDryer vs Creality Space Pi vs SUNLU S4):** https://slicebridge.com/compare/polymaker-polydryer-vs-creality-space-pi-vs-sunlu-s4 (15% OFF Polymaker code `SLICEBRIDGE`: https://slicebridge.com/go/polymaker-store)
 - **Creality Space Pi vs SUNLU S2 vs S4 Dryer Lab Comparison:** https://slicebridge.com/compare/creality-space-pi-vs-sunlu-s2-vs-s4
 - **AMS vs 4-Head Purge Waste Calculator:** https://slicebridge.com/tools/purge-waste-calculator
 - **3D Print & Etsy Profit Calculator:** https://slicebridge.com/tools/print-cost-calculator
