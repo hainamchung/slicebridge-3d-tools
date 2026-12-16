@@ -79,6 +79,8 @@ python3 tools/extract_3mf_to_stl.py makerworld_model.3mf --split --seat-z0 -o ./
 ---
 
 ## 5. Free Maker Tools & Troubleshooting Guides on SliceBridge
+- **Pre-Slice `.GLB` Clay & Printability CLI Inspector (Zero-Dependency Python):** [tools/inspect_glb_clay_stats.py](tools/inspect_glb_clay_stats.py) — catches 1.8mm meter-scale specks, Y-up rotation, Draco/Meshopt compression & low-poly baked-texture traps before slicing
+- **🇧🇷 Guia PT-BR — Figuras Anime & Miniaturas IA (Meshy / Tripo3D / Rodin → `.STL 150mm` Resina 8K):** [guides/pt-br-figuras-anime-resina-meshy-tripo3d-stl-150mm.md](guides/pt-br-figuras-anime-resina-meshy-tripo3d-stl-150mm.md) | [SliceScan PT-BR](https://slicebridge.com/pt/scan)
 - **⚡ 1-Second URL-Prefix Trick:** Prepend `slicebridge.com/` before any public Meshy/Tripo/Hunyuan/Rodin link — e.g. `https://slicebridge.com/https://www.meshy.ai/s/6LXGR3`
 - **Tripo3D / Meshy Dragon & Monster `.GLB → 32mm/150mm Tabletop .STL`:** [guides/tripo3d-dragon-monster-glb-to-tabletop-stl.md](guides/tripo3d-dragon-monster-glb-to-tabletop-stl.md) | [Web Guide](https://slicebridge.com/scan/tripo3d-monster-dragon-tabletop-miniature-stl)
 - **Fix `"Isolated Objects Detected"` `.3MF`, Copy OrcaSlicer Filament Profiles to Flash Studio & AD5X vs Kobra X:** [guides/fix-isolated-objects-3mf-and-orcaslicer-to-flash-studio.md](guides/fix-isolated-objects-3mf-and-orcaslicer-to-flash-studio.md) | [Isolated 3MF Fix](https://slicebridge.com/convert/fix-bambu-studio-isolated-objects-detected-3mf) | [Orca -> Flash Studio](https://slicebridge.com/convert/copy-filament-profiles-orcaslicer-to-flash-studio) | [AD5X vs Kobra X](https://slicebridge.com/compare/flashforge-ad5x-vs-anycubic-kobra-x-multicolor)
