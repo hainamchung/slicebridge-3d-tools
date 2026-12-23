@@ -103,3 +103,5 @@ python3 tools/extract_3mf_to_stl.py makerworld_model.3mf --split --seat-z0 -o ./
 
 ## License
 MIT — free to fork, star, and share. Always respect original model creator licenses when downloading public AI 3D assets.
+- [Anycubic Kobra S1 / Kobra X (ACE Pro 4–8 Color) & Elegoo Centauri Carbon 1/2 Multicolor `.3MF` -> `.STL` Guide](guides/anycubic-kobra-s1-kobra-x-elegoo-centauri-carbon-2-multicolor-3mf-to-stl.md)
+- [FR: Convertir un `.3MF` MakerWorld et un `.GLB` IA en `.STL` 150mm Gratuitement](guides/fr-convertir-3mf-makerworld-et-glb-ia-en-stl-150mm-gratuit.md)
