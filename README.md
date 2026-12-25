@@ -57,6 +57,14 @@ python3 tools/extract_3mf_to_stl.py makerworld_model.3mf --split --seat-z0 -o ./
 
 *(Prefer zero-install browser conversion or color-based split `.STL`s? Use **[slicebridge.com/convert/3mf-to-stl](https://slicebridge.com/convert/3mf-to-stl)** — single files are 100% free forever.)*
 
+### 3c. Standalone Python CLI: Anycubic Kobra S1 / Dual ACE 2 Pro (8-Color) `.3MF` Inspector
+
+Verify 8-slot Dual ACE 2 Pro `filament_settings_id`, `filament_map_mode`, `filament_maps`, and `250×250mm` bed compatibility before opening Bambu / MakerWorld `.3MF` files in Anycubic Slicer Next:
+
+```bash
+python3 tools/inspect_anycubic_kobra_s1_3mf.py my_project.3mf
+```
+
 ---
 
 ## 4. Localized Web Tools & Guides (12 Markets)
@@ -79,6 +87,8 @@ python3 tools/extract_3mf_to_stl.py makerworld_model.3mf --split --seat-z0 -o ./
 ---
 
 ## 5. Free Maker Tools & Troubleshooting Guides on SliceBridge
+- **🇪🇸 Guía ES — Extraer Modelos 3D de una Web (AIMIA, Tripo3D, Meshy, Hunyuan3D → `.STL 150 mm`) + `.3MF` Multicolor:** [guides/es-extraer-modelo-3d-web-aimia-tripo3d-a-stl-150mm.md](guides/es-extraer-modelo-3d-web-aimia-tripo3d-a-stl-150mm.md) | [SliceScan ES](https://slicebridge.com/es/scan) | [AIMIA → STL](https://slicebridge.com/scan/aimia-makerworld-ai-3d-scanner-glb-to-150mm-stl) | [Extraer 3D Web](https://slicebridge.com/scan/extract-3d-model-from-website-online-to-stl)
+- **Anycubic Kobra S1 / Dual ACE 2 Pro (8-Color) `.3MF` CLI Inspector (Zero-Dependency Python):** [tools/inspect_anycubic_kobra_s1_3mf.py](tools/inspect_anycubic_kobra_s1_3mf.py) | [Kobra S1 8-Color Guide](https://slicebridge.com/convert/anycubic-kobra-s1-dual-ace-pro-8-color-3mf-to-stl) | [Snapmaker Orca v2 Guide](https://slicebridge.com/convert/snapmaker-orca-v2-full-spectrum-multicolor-3mf)
 - **🇩🇪 Anleitung DE — Bambu / MakerWorld `.3MF` & KI-3D `.GLB → 150 mm Z-up .STL` (Clay-Mode Check + 1s-Trick):** [guides/de-bambu-3mf-und-ki-3d-glb-in-stl-umwandeln.md](guides/de-bambu-3mf-und-ki-3d-glb-in-stl-umwandeln.md) | [SliceScan DE](https://slicebridge.com/de/scan) | [Studio DE](https://slicebridge.com/de/studio)
 - **Bambu Lab P3C/H2C & MakerWorld `.3MF` → Snapmaker U1 / Elegoo Centauri 2 `.STL` + Download `.GLB` from Link:** [guides/bambu-p3c-h2c-elegoo-centauri-2-3mf-to-stl-and-u1.md](guides/bambu-p3c-h2c-elegoo-centauri-2-3mf-to-stl-and-u1.md) | [P3C/H2C → U1](https://slicebridge.com/convert/bambu-lab-p3c-h2c-3mf-to-snapmaker-u1-flashforge) | [Elegoo Centauri 2](https://slicebridge.com/convert/elegoo-centauri-2-makerworld-3mf-to-stl) | [Download GLB from Link](https://slicebridge.com/scan/download-glb-file-from-link) | [Hunyuan3D/Hi3D Clay Check](https://slicebridge.com/scan/hunyuan3d-hi3d-clay-mode-check-glb-to-stl)
 - **Pre-Slice `.GLB` Clay & Printability CLI Inspector (Zero-Dependency Python):** [tools/inspect_glb_clay_stats.py](tools/inspect_glb_clay_stats.py) — catches 1.8mm meter-scale specks, Y-up rotation, Draco/Meshopt compression & low-poly baked-texture traps before slicing
