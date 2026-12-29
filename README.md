@@ -115,3 +115,6 @@ python3 tools/inspect_anycubic_kobra_s1_3mf.py my_project.3mf
 MIT — free to fork, star, and share. Always respect original model creator licenses when downloading public AI 3D assets.
 - [Anycubic Kobra S1 / Kobra X (ACE Pro 4–8 Color) & Elegoo Centauri Carbon 1/2 Multicolor `.3MF` -> `.STL` Guide](guides/anycubic-kobra-s1-kobra-x-elegoo-centauri-carbon-2-multicolor-3mf-to-stl.md)
 - [FR: Convertir un `.3MF` MakerWorld et un `.GLB` IA en `.STL` 150mm Gratuitement](guides/fr-convertir-3mf-makerworld-et-glb-ia-en-stl-150mm-gratuit.md)
+
+## Latest Workflow Guide
+- [Tripo3D URL, Local .GLB & Bambu Lab P2S .3MF to .STL Workflow](guides/tripo3d-bambu-p2s-glb-3mf-to-stl-workflow.md)
