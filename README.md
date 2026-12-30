@@ -65,6 +65,16 @@ Verify 8-slot Dual ACE 2 Pro `filament_settings_id`, `filament_map_mode`, `filam
 python3 tools/inspect_anycubic_kobra_s1_3mf.py my_project.3mf
 ```
 
+### 3d. Standalone Python CLI: Batch Local `.GLB → 150mm Z-Up Binary .STL` Converter
+
+Batch-convert an entire directory of uncompressed local `.glb` files (Y-up → Z-up, centered X/Y, seated on `Z = 0`, scaled to 150mm) with `--json` output and automatic Draco/Meshopt fallback links:
+
+```bash
+python3 tools/batch_glb_to_stl_mm.py ./my_glb_models --height-mm 150 -o ./stl_ready --json
+```
+
+*(For Draco/Meshopt-compressed local `.glb` / `.gltf` files or zero-install browser conversion, use **[slicebridge.com/scan/local-glb-gltf-file-to-stl-z-up-mm-converter](https://slicebridge.com/scan/local-glb-gltf-file-to-stl-z-up-mm-converter)**.)*
+
 ---
 
 ## 4. Localized Web Tools & Guides (12 Markets)
@@ -118,3 +128,5 @@ MIT — free to fork, star, and share. Always respect original model creator lic
 
 ## Latest Workflow Guide
 - [Tripo3D URL, Local .GLB & Bambu Lab P2S .3MF to .STL Workflow](guides/tripo3d-bambu-p2s-glb-3mf-to-stl-workflow.md)
+- [🇧🇷🇪🇸 PT-BR & Español: Tripo3D / GLB Local e Bambu Lab P2S `.3MF` para `.STL` 150mm Grátis](guides/pt-br-es-tripo3d-glb-bambu-p2s-3mf-para-stl.md)
+- [Batch Local `.GLB → 150mm Z-Up Binary .STL` Python CLI (Zero Dependencies)](tools/batch_glb_to_stl_mm.py)
