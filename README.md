@@ -130,3 +130,6 @@ MIT — free to fork, star, and share. Always respect original model creator lic
 - [Tripo3D URL, Local .GLB & Bambu Lab P2S .3MF to .STL Workflow](guides/tripo3d-bambu-p2s-glb-3mf-to-stl-workflow.md)
 - [🇧🇷🇪🇸 PT-BR & Español: Tripo3D / GLB Local e Bambu Lab P2S `.3MF` para `.STL` 150mm Grátis](guides/pt-br-es-tripo3d-glb-bambu-p2s-3mf-para-stl.md)
 - [Batch Local `.GLB → 150mm Z-Up Binary .STL` Python CLI (Zero Dependencies)](tools/batch_glb_to_stl_mm.py)
+
+- [Extract Embedded 4K/2K PBR Textures (`BaseColor`, `Normal`, `Roughness`) from `.GLB` Python CLI (Zero Dependencies)](tools/extract_glb_pbr_textures.py)
+- [🇩🇪🇮🇹 Deutsch & Italiano: Flashforge AD5X `.3MF` & Tripo3D 4K PBR `.GLB -> 150mm .STL` Guide](guides/de-it-flashforge-ad5x-tripo3d-4k-pbr-glb-zu-stl.md)
